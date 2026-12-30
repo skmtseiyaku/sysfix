@@ -2,7 +2,7 @@
 
 55 个中文排障技能，覆盖 Windows 和 macOS。适合按症状查阅，也可把单个技能交给支持 [Agent Skills](https://agentskills.io/specification) 的工具使用。
 
-**[查看完整索引 →](索引.md)**
+**[查看完整索引 →](index.md)**
 
 ## 从症状开始
 

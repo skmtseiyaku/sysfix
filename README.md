@@ -18,17 +18,17 @@
 
 | 主题 | 篇数 | 示例 |
 |---|---:|---|
-| [驱动、网络与电源](索引.md#驱动网络与电源) | 8 | [安装与修复 SoundWire 音频设备驱动](skills/install-repair-soundwire-audio/SKILL.md) · [恢复休眠选项的原始可见性](skills/hibernate-option-restore/SKILL.md) |
-| [账户、云端与远程连接](索引.md#账户云端与远程连接) | 9 | [清除 Windows 设备备份](skills/windows-oobe-backups/SKILL.md) · [排查 Sony Digital Paper 配对证书](skills/sony-digital-paper-cert/SKILL.md) |
-| [应用、文件关联与系统策略](索引.md#应用文件关联与系统策略) | 11 | [诊断 Windows 文件默认关联](skills/windows-file-defaults/SKILL.md) · [定位 Dell 显示器软件遗留的桌面菜单](skills/dell-desktop-menu/SKILL.md) |
-| [搜索与命令历史](索引.md#搜索与命令历史) | 4 | [清理资源管理器的搜索建议](skills/clear-explorer-search/SKILL.md) · [清理 Win+R 的运行记录](skills/windows-run-history/SKILL.md) |
-| [资源管理器、图标与窗口](索引.md#资源管理器图标与窗口) | 8 | [恢复文档文件夹的图标和本地化名称](skills/documents-folder-icon/SKILL.md) · [恢复 Windows 自带应用的窗口位置和大小](skills/app-window-placement/SKILL.md) |
-| [任务栏与桌面显示](索引.md#任务栏与桌面显示) | 10 | [排查旧版 Windows 托盘图标缓存](skills/tray-legacy-cache/SKILL.md) · [核实桌面水印回退状态](skills/verify-watermark-rollback/SKILL.md) |
-| [macOS 偏好、隐私与安装包](索引.md#macos-偏好隐私与安装包) | 5 | [清理 Finder「前往文件夹」输入历史](skills/mac-finder-go-history/SKILL.md) · [在 Mac 上检查和展开 PKG 安装包](skills/mac-inspect-pkg/SKILL.md) |
+| [驱动、网络与电源](index.md#驱动网络与电源) | 8 | [安装与修复 SoundWire 音频设备驱动](skills/install-repair-soundwire-audio/SKILL.md) · [恢复休眠选项的原始可见性](skills/hibernate-option-restore/SKILL.md) |
+| [账户、云端与远程连接](index.md#账户云端与远程连接) | 9 | [清除 Windows 设备备份](skills/windows-oobe-backups/SKILL.md) · [排查 Sony Digital Paper 配对证书](skills/sony-digital-paper-cert/SKILL.md) |
+| [应用、文件关联与系统策略](index.md#应用文件关联与系统策略) | 11 | [诊断 Windows 文件默认关联](skills/windows-file-defaults/SKILL.md) · [定位 Dell 显示器软件遗留的桌面菜单](skills/dell-desktop-menu/SKILL.md) |
+| [搜索与命令历史](index.md#搜索与命令历史) | 4 | [清理资源管理器的搜索建议](skills/clear-explorer-search/SKILL.md) · [清理 Win+R 的运行记录](skills/windows-run-history/SKILL.md) |
+| [资源管理器、图标与窗口](index.md#资源管理器图标与窗口) | 8 | [恢复文档文件夹的图标和本地化名称](skills/documents-folder-icon/SKILL.md) · [恢复 Windows 自带应用的窗口位置和大小](skills/app-window-placement/SKILL.md) |
+| [任务栏与桌面显示](index.md#任务栏与桌面显示) | 10 | [排查旧版 Windows 托盘图标缓存](skills/tray-legacy-cache/SKILL.md) · [核实桌面水印回退状态](skills/verify-watermark-rollback/SKILL.md) |
+| [macOS 偏好、隐私与安装包](index.md#macos-偏好隐私与安装包) | 5 | [清理 Finder「前往文件夹」输入历史](skills/mac-finder-go-history/SKILL.md) · [在 Mac 上检查和展开 PKG 安装包](skills/mac-inspect-pkg/SKILL.md) |
 
 ## 使用方法
 
-**手动查阅**　打开[索引](索引.md)，先读专题开头的适用条件。确认系统版本、目标设备和改动范围，再按步骤检查。使用对照项目验证效果，例如既要确认应用能正常打开文件，也要确认其他后缀的默认程序没有变化。
+**手动查阅**　打开[索引](index.md)，先读专题开头的适用条件。确认系统版本、目标设备和改动范围，再按步骤检查。使用对照项目验证效果，例如既要确认应用能正常打开文件，也要确认其他后缀的默认程序没有变化。
 
 **在 Codex 中使用**　这里按工具无关的集合形式存放技能，根目录的 `skills/` 用于浏览。按需把其中一个完整目录复制到下表的对应位置，保持文件夹名与 `name` 一致。详细加载规则见 [Codex Skills 文档](https://developers.openai.com/codex/skills/)。
 
@@ -42,6 +42,8 @@
 > 使用 `$install-repair-soundwire-audio` 帮我查为什么重装后没有声音。先做只读诊断，说明故障在哪一层，暂不卸载驱动。
 
 单篇技能可以独立使用。“相关专题”链接用于跳转到集合中的其他技能，只安装一篇时可通过仓库索引查看其余内容。
+
+**需要编写脚本时**　从对应专题提取输入、筛选条件和复查方法。先输出拟变更清单，区分无需处理、无法判断和可以执行的情况。对需要写入的步骤，记录原状态和恢复办法。涉及设备、账户和文件路径的参数在目标环境中获取。
 
 ## 操作边界
 

@@ -14,6 +14,10 @@ description: "保留 Windows 聚焦壁纸并隐藏“了解此图片”桌面图
 
 社区方法针对 `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel` 下的 `{2cc5ca98-6485-489a-920e-b3e88a6ccce3}`。DWORD 值 1 表示隐藏，撤销时按变更前的状态还原。
 
+### 编写脚本时如何限定范围
+
+以用户范围、NewStartPanel 和下方 CLSID 三者定位唯一值。读出存在性、类型和数据，若已是 DWORD 1 则跳过，类型异常则停止。将原状态和计划写入的 1 成对保存，确认后仅设置这个值。刷新桌面并核对其他图标。还原时依据保存的状态决定恢复数据或撤销新增值。
+
 ## 复查
 
 刷新后检查其他图标仍在且聚焦正常。需要还原时恢复旧值，仅在原先缺失时删除新增值。

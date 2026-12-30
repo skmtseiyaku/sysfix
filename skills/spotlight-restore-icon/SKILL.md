@@ -14,6 +14,10 @@ description: "恢复 Windows 聚焦背景下消失的“了解此图片”图标
 
 社区方法针对 `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\HideDesktopIcons\NewStartPanel` 下的 `{2cc5ca98-6485-489a-920e-b3e88a6ccce3}`。DWORD 值 1 表示隐藏，撤销时按变更前的状态还原。
 
+### 编写脚本时如何限定范围
+
+读取隐藏前的记录，将原先缺失、原有 DWORD 与未记录分开处理。目标已恢复则退出。只有确认本次隐藏新增了该值，且当前仍为 DWORD 1 时才计划移除。原有值按记录还原。基线缺失或发生其他修改时先停下，检查背景模式和桌面显示设置。
+
 ## 复查
 
 刷新桌面或重新登录，确认图标与背景轮换。图标仍未出现时不创建未知命名空间。

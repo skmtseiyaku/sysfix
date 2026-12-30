@@ -1,0 +1,11 @@
+# Keep the repository documentation-only by default.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/index.md
+!/skills/
+/skills/*
+!/skills/*/
+/skills/*/*
+!/skills/*/SKILL.md
